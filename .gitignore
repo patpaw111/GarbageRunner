@@ -1,0 +1,38 @@
+# Visual Studio files
+.vs/
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Compiled files
+*.VC.db
+*.VC.opendb
+
+# ============================================
+# EXCLUDE LARGE ASSET FOLDERS
+# ============================================
+Content/__ExternalActors__/
+Content/__ExternalObjects__/
+Content/Developers/
+Content/Collections/
+Content/Survival_Character/
+Content/Characters/
+Content/Fab/
+Content/LevelPrototyping/
+
+# ============================================
+# KEEP: Source, Config, Blueprint, UI, Input, Map
+# ============================================
